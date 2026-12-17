@@ -2679,7 +2679,7 @@ ID,Soc_ID,Var_ID,Value,Code_ID,Comment,Source,sub_case,year,source_coded_data,ad
 2678,B20,B016,3.59,,,bhanu1992[33],,1974,Binford_2001_Table_8.08,
 2679,B200,B016,,,,,,,,
 2680,B201,B016,,,,,,,,
-2681,B202,B016,305,,,steward1933[290];steward1938[127],,1870,Binford_2001_Table_8.08,"Note: original references were to Steward 1933:290, 1977:127; assume this is an error and that the second should be 1938:127."
+2681,B202,B016,3.05,,,steward1933[290];steward1938[127],,1870,Binford_2001_Table_8.08,"Note: original references were to Steward 1933:290, 1977:127; assume this is an error and that the second should be 1938:127."
 2682,B203,B016,,,,,,,,
 2683,B204,B016,,,,,,,,
 2684,B205,B016,,,,,,,,
