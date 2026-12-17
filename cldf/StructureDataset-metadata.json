@@ -16,7 +16,7 @@
         {
             "rdf:about": "https://github.com/D-PLACE/dplace-dataset-binford",
             "rdf:type": "prov:Entity",
-            "dc:created": "v3.1-1-gf78d6a7",
+            "dc:created": "v3.2-1-g23ea4c4",
             "dc:title": "Repository"
         },
         {
